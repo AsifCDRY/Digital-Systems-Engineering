@@ -1,0 +1,7 @@
+vhdl work "ipcore_dir/icon.vhd"
+vhdl work "sdram_controller.vhd"
+vhdl work "ipcore_dir/ila.vhd"
+vhdl work "CPU_gen.vhd"
+vhdl work "cache_sram.vhd"
+vhdl work "cache_controller.vhd"
+vhdl work "top_level.vhd"

@@ -1,0 +1,5 @@
+set -tmpdir "/home/student1/ssivapra/Desktop/coe758/Project1/xst/projnav.tmp"
+set -xsthdpdir "/home/student1/ssivapra/Desktop/coe758/Project1/xst"
+elaborate
+-ifn cache_controller.prj
+-ifmt mixed

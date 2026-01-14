@@ -1,0 +1,1 @@
+vhdtdtfi -prj Project1 -o /home/student2/rvo/Downloads/Project1/cache_controller.vhi -module cache_controller -template /CMC/tools/xilinx/13.4/ISE_DS/ISE//data/vhdlinst.tft -deleteonerror -lib work cache_controller.vhd 

@@ -1,0 +1,20 @@
+EN cache_sram NULL "/home/student2/rvo/Downloads/7pm prj 1/6pm proj 1/Project1/cache_sram.vhd" sub00/vhpl06 1760564020
+AR ila ila_a /home/student1/msabesan/COE758/Proj1/ipcore_dir/ila.vhd sub00/vhpl13 1760738634
+AR icon icon_a /home/student1/msabesan/COE758/Proj1/ipcore_dir/icon.vhd sub00/vhpl11 1760738632
+EN cache_controller NULL /home/student1/msabesan/COE758/Proj1/cache_controller.vhd sub00/vhpl04 1760738637
+AR top_level behavioral /home/student1/msabesan/COE758/Proj1/top_level.vhd sub00/vhpl09 1760738644
+AR top_cache behavioral "/home/student2/rvo/Downloads/6pm proj 1/Project1/top_level.vhd" sub00/vhpl17 1760478353
+EN icon NULL /home/student1/msabesan/COE758/Proj1/ipcore_dir/icon.vhd sub00/vhpl10 1760738631
+EN cpu_gen NULL /home/student1/msabesan/COE758/Proj1/CPU_gen.vhd sub00/vhpl00 1760738635
+EN sram NULL /home/student1/msabesan/COE758/Proj1/ipcore_dir/sram.vhd sub00/vhpl18 1760738639
+AR cache_sram behavioral "/home/student2/rvo/Downloads/7pm prj 1/6pm proj 1/Project1/cache_sram.vhd" sub00/vhpl07 1760564021
+AR sdram_controller behavioral /home/student1/msabesan/COE758/Proj1/sdram_controller.vhd sub00/vhpl03 1760738642
+AR sram sram_a /home/student1/msabesan/COE758/Proj1/ipcore_dir/sram.vhd sub00/vhpl19 1760738640
+EN ila_new NULL "/home/student2/rvo/Downloads/6pm proj 1/Project1/ipcore_dir/ILA_new.vhd" sub00/vhpl14 1760474009
+AR cpu_gen behavioral /home/student1/msabesan/COE758/Proj1/CPU_gen.vhd sub00/vhpl01 1760738636
+EN sdram_controller NULL /home/student1/msabesan/COE758/Proj1/sdram_controller.vhd sub00/vhpl02 1760738641
+AR cache_controller behavioral /home/student1/msabesan/COE758/Proj1/cache_controller.vhd sub00/vhpl05 1760738638
+AR ila_new ila_new_a "/home/student2/rvo/Downloads/6pm proj 1/Project1/ipcore_dir/ILA_new.vhd" sub00/vhpl15 1760474010
+EN top_cache NULL "/home/student2/rvo/Downloads/6pm proj 1/Project1/top_level.vhd" sub00/vhpl16 1760479137
+EN ila NULL /home/student1/msabesan/COE758/Proj1/ipcore_dir/ila.vhd sub00/vhpl12 1760738633
+EN top_level NULL /home/student1/msabesan/COE758/Proj1/top_level.vhd sub00/vhpl08 1760738643

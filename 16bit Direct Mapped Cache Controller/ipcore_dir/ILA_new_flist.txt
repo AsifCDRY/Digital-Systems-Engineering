@@ -1,0 +1,14 @@
+# Output products list for <ILA_new>
+ILA_new.asy
+ILA_new.cdc
+ILA_new.gise
+ILA_new.ngc
+ILA_new.sym
+ILA_new.vhd
+ILA_new.vho
+ILA_new.xco
+ILA_new.xise
+ILA_new_flist.txt
+ILA_new_readme.txt
+ILA_new_xmdf.tcl
+_xmsgs/pn_parser.xmsgs

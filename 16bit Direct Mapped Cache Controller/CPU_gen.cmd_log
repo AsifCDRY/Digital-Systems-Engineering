@@ -1,0 +1,9 @@
+xst -intstyle ise -ifn "/home/student1/ssivapra/Desktop/coe758/Project1/CPU_gen.xst" -ofn "/home/student1/ssivapra/Desktop/coe758/Project1/CPU_gen.syr" 
+xst -intstyle ise -ifn "/home/student1/ssivapra/Desktop/coe758/Project1/CPU_gen.xst" -ofn "/home/student1/ssivapra/Desktop/coe758/Project1/CPU_gen.syr" 
+xst -intstyle ise -ifn "/home/student1/ssivapra/Desktop/coe758/Project1/CPU_gen.xst" -ofn "/home/student1/ssivapra/Desktop/coe758/Project1/CPU_gen.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -i -p xc3s500e-fg320-5 CPU_gen.ngc CPU_gen.ngd  
+map -intstyle ise -p xc3s500e-fg320-5 -cm area -ir off -pr off -c 100 -o CPU_gen_map.ncd CPU_gen.ngd CPU_gen.pcf 
+par -w -intstyle ise -ol high -t 1 CPU_gen_map.ncd CPU_gen.ncd CPU_gen.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml CPU_gen.twx CPU_gen.ncd -o CPU_gen.twr CPU_gen.pcf 
+bitgen -intstyle ise -f CPU_gen.ut CPU_gen.ncd 
+vhdtdtfi -prj Project1 -o /home/student1/ssivapra/Desktop/coe758/Project1/CPU_gen.vhi -module CPU_gen -template /CMC/tools/xilinx/13.4/ISE_DS/ISE//data/vhdlinst.tft -deleteonerror -lib work CPU_gen.vhd 

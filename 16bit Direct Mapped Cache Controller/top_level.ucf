@@ -1,0 +1,2 @@
+Net "clk" loc = "C9";
+//Net "clk" PERIOD = 20ns HIGH 50%;
